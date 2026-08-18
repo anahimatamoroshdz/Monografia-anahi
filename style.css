@@ -1,0 +1,82 @@
+/* ===================================================
+   1. ESTILOS GENERALES
+   =================================================== */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #f1f1f1;
+}
+
+.jojo-title {
+    color: #d3009e;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.986);
+}
+
+.bg-purple {
+    background-color: #3b1c54 !important;
+}
+
+/* Badge de Monografía personalizado */
+.badge-custom {
+    background-color: #d3009e; /* Color cian brillante */
+    color: #000000;
+    font-weight: bold;
+}
+
+/* ===================================================
+   2. POSITION Y DISPLAY
+   =================================================== */
+
+/* REQUISITO 1: POSITION RELATIVE */
+.img-container {
+    position: relative; 
+    overflow: hidden;
+    height: 100%;
+    min-height: 200px;
+}
+
+/* DISPLAY BLOCK */
+.jojo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block; 
+}
+
+/* POSITION ABSOLUTE (Etiqueta personalizada) */
+.part-number {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #ff007f;
+    color: #ffffff;
+    padding: 6px 14px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    border-radius: 6px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.6);
+}
+
+/* ===================================================
+   3. ESTILOS DE LAS TARJETAS (CARDS)
+   =================================================== */
+.jojo-card {
+    background-color: #1e1e1e !important;
+    border: 1px solid #2a2a2a;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.jojo-card .card-title {
+    color: #ffcc00;
+}
+
+.jojo-card .card-text {
+    font-size: 0.9rem;
+    color: #d1d1d1;
+}
